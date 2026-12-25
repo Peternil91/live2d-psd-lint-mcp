@@ -1,8 +1,14 @@
 # live2d-psd-lint-mcp
 
+[![live2d-psd-lint-mcp MCP server](https://glama.ai/mcp/servers/Peternil91/live2d-psd-lint-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Peternil91/live2d-psd-lint-mcp)
+
 Local Model Context Protocol (MCP) stdio server for validating Live2D Cubism PSD layer manifests before rigging: canonical 7-part group checks, `_L` / `_R` anatomical symmetry pairing, layer hygiene diagnostics, and deterministic rig readiness scoring (`0-100`).
 
 Zero external API keys and zero outbound network calls required.
+
+## Glama MCP Listing
+
+You can inspect tool schemas, quality ratings, and try `live2d-psd-lint-mcp` online via the [Glama MCP server listing](https://glama.ai/mcp/servers/Peternil91/live2d-psd-lint-mcp) and [MCP Inspector](https://glama.ai/mcp/inspector) before installing locally.
 
 ## Included Tools
 
