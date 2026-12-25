@@ -1,5 +1,7 @@
 # live2d-psd-lint-mcp
 
+<!-- mcp-name: io.github.Peternil91/live2d-psd-lint-mcp -->
+
 [![live2d-psd-lint-mcp MCP server](https://glama.ai/mcp/servers/Peternil91/live2d-psd-lint-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Peternil91/live2d-psd-lint-mcp)
 
 Local Model Context Protocol (MCP) stdio server for validating Live2D Cubism PSD layer manifests before rigging: canonical 7-part group checks, `_L` / `_R` anatomical symmetry pairing, layer hygiene diagnostics, and deterministic rig readiness scoring (`0-100`).

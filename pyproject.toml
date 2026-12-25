@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "live2d-psd-lint-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "Local MCP server for validating Live2D Cubism PSD layer manifests: canonical 7-part groups, _L/_R symmetry pairing, hygiene diagnostics, and rig readiness scoring."
 readme = "README.md"
 license = "MIT"
